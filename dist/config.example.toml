@@ -1,0 +1,44 @@
+# terminal mode
+terminal = false
+
+# set camera to a static picture (camera.png and camera_event.png)
+camera = true
+
+# whether to use terminal proxy
+terminal_proxy = false
+
+# the last numbers on the serial
+serial_digits = 491192
+ 
+# builtin fps limiter
+fps_limiter = true
+
+[bana]
+enabled = true
+access_code = '30730273167899430416'
+chip_id = '00000000000000000000000000000000'
+
+[input]
+enabled = true
+background = false
+sdl_ps_hid_api = true
+# previous behaviour is false
+sdl_raw_input = true
+
+[touch]
+enabled = true
+
+[real_bana]
+enabled = false
+
+[network]
+# max length = 34
+mucha_host = "mucha5dxplus.local"
+# comment or set it to 0 to use default one (10082, 10112 for CN region)
+# mucha_port = 10082
+bind_interface_ip = "0.0.0.0"
+
+[res_patch]
+enabled = false
+width = 1920
+height = 1080
